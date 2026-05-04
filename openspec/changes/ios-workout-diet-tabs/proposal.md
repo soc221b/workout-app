@@ -2,7 +2,7 @@
 Users need a focused iOS fitness companion that combines daily protein tracking and workout execution in one place. Current workflows often split meal logging and training plans across different apps, creating friction and reducing adherence.
 
 ## What Changes
-- Add a new iOS app experience with a bottom tab bar containing:
+- Add a new iOS app experience built with React Native, with a bottom tab bar containing:
   - **Today** tab
   - **Setting** tab
 - In **Today**, add two primary sections:
@@ -43,3 +43,7 @@ Users need a focused iOS fitness companion that combines daily protein tracking 
 - Introduces core data models for user profile, diet logs, workout plans, workout logs
 - Adds tab-based navigation and daily dashboard flow
 - Enables foundational tracking loop (plan → execute → review)
+
+
+## Implementation Constraint
+- iOS client implementation must use React Native (JavaScript/TypeScript), not native SwiftUI/UIKit screens.

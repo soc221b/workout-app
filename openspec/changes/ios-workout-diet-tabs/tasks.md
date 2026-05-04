@@ -1,6 +1,7 @@
-## 1. Navigation & App Shell
-- [ ] 1.1 Create iOS app shell with bottom tab navigation: Today, Setting
-- [ ] 1.2 Scaffold view models/state containers for Today and Setting tabs
+## 1. Navigation & App Shell (React Native)
+- [ ] 1.1 Create React Native iOS app shell with bottom tab navigation: Today, Setting
+- [ ] 1.2 Set up React Navigation (`@react-navigation/native`, bottom tabs)
+- [ ] 1.3 Scaffold screen-level state containers/hooks for Today and Setting tabs
 
 ## 2. Domain Models & Persistence
 - [ ] 2.1 Implement models: UserProfile, DietLog, WorkoutPlan, Exercise, ExerciseSet, WorkoutLog
@@ -32,6 +33,6 @@
 - [ ] 6.4 Persist settings and trigger protein target recalculation
 
 ## 7. Quality
-- [ ] 7.1 Unit tests for protein target/progress calculations and validation rules
-- [ ] 7.2 UI tests for critical flows: quick protein log, start workout, edit workout plan
+- [ ] 7.1 Unit tests (Jest) for protein target/progress calculations and validation rules
+- [ ] 7.2 UI/component tests (React Native Testing Library) for critical flows: quick protein log, start workout, edit workout plan
 - [ ] 7.3 Accessibility pass for labels, tap targets, and dynamic type support

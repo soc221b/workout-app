@@ -1,12 +1,12 @@
 ## Overview
-This design introduces a two-tab iOS app centered on daily execution: protein tracking and workout completion. The architecture should separate UI state from persistence to support iterative feature growth.
+This design introduces a two-tab iOS app centered on daily execution: protein tracking and workout completion. The iOS client is implemented in React Native (TypeScript), with architecture that separates UI state from persistence to support iterative feature growth.
 
 ## Information Architecture
-- Root navigation: `UITabBarController` (or SwiftUI `TabView`)
-  - `TodayView`
-    - `DietCard`
-    - `WorkoutCard`
-  - `SettingsView`
+- Root navigation: React Navigation `BottomTabNavigator`
+  - `TodayScreen`
+    - `DietSection`
+    - `WorkoutSection`
+  - `SettingScreen`
 
 ## Data Model
 ### UserProfile
@@ -68,7 +68,7 @@ This design introduces a two-tab iOS app centered on daily execution: protein tr
 - Previous button opens a historical log list for reference
 
 ## Persistence
-- Initial implementation can use local persistence (SwiftData/Core Data).
+- Initial implementation can use React Native local persistence (e.g., AsyncStorage for baseline, SQLite/Realm as future upgrade).
 - Store logs by date to support today dashboard and history.
 - Normalize weight units internally to kg for consistent protein target calculations.
 
@@ -84,3 +84,8 @@ This design introduces a two-tab iOS app centered on daily execution: protein tr
 - Social sharing
 - Advanced analytics charts beyond half-circle progress
 - Wearables integrations
+
+## React Native Technical Notes
+- Use TypeScript for screens, models, and view-model/state modules.
+- Suggested libraries: `@react-navigation/bottom-tabs` for tabs and `react-native-svg` for half-circle progress.
+- Keep domain logic framework-agnostic so calculations can be unit tested in pure TypeScript.
