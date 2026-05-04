@@ -1,0 +1,8 @@
+name: ios-workout-diet-tabs
+status: proposed
+created: 2026-05-04
+artifacts:
+  - proposal.md
+  - design.md
+  - tasks.md
+  - spec.md
